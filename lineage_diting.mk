@@ -28,8 +28,8 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 WITH_GMS := true
 TARGET_ENABLE_BLUR := true
 PRODUCT_NO_CAMERA := true
-TARGET_PREBUILT_LAWNCHAIR_LAUNCHER := true
-
+TARGET_PREBUILT_LAWNCHAIR_LAUNCHER := false
+RISING_MAINTAINER := Jezzay97
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    lineageChipset="SnapDragon 8+ Gen 1" \
-    lineageMaintainer="Jezzay97"
+    RisingChipset="Snapdragon 8+ Gen 1" \
+    RisingMaintainer="Jezzay97"
