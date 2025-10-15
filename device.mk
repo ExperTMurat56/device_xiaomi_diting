@@ -13,6 +13,10 @@ $(call inherit-product, vendor/xiaomi/diting/diting-vendor.mk)
 # MiuiCamera
 $(call inherit-product-if-exists, device/xiaomi/miuicamera-diting/device.mk)
 
+# Overlays
+DEVICE_PACKAGE_OVERLAYS += \
+    $(LOCAL_PATH)/overlay-lineage
+
 # Blur
 TARGET_ENABLE_BLUR := true
 
