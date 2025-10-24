@@ -7,10 +7,10 @@
 # Inherit from diting device
 $(call inherit-product, device/xiaomi/diting/device.mk)
 
-# Inherit from common lineage configuration
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit from common infinity configuration
+$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_diting
+PRODUCT_NAME := infinity_diting
 PRODUCT_DEVICE := diting
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Xiaomi
@@ -24,10 +24,12 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
-# lineage stuff
+# infinity stuff
 TARGET_BOOT_ANIMATION_RES := 1080
 TARGET_BUILD_APERTURE_CAMERA := false
 TARGET_HAS_UDFPS := true
 TARGET_SUPPORTS_BLUR := true
 WITH_GAPPS := true
-
+INFINITY_BUILD_TYPE := UNOFFICIAL
+INFINITY_MAINTAINER := MuratCan16
+PRODUCT_NO_CAMERA := true
